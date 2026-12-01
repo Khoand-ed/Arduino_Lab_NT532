@@ -1,0 +1,20 @@
+# FaceNet đã huấn luyện sẵn (~226 MB), vượt giới hạn 100 MB/file của GitHub.
+# Tải lại từ link Google Drive trong đề, chép vào source/Models/.
+source/Models/*.pb
+source/Models/*.ckpt*
+source/Models/*.meta
+
+# SVM do nhóm tự train (sinh lại bằng classifier.py)
+source/Models/*.pkl
+
+# Ảnh khuôn mặt (dữ liệu cá nhân) và kết quả đo
+source/Dataset/
+source/results/
+
+# Môi trường Python và cache
+.venv/
+__pycache__/
+*.pyc
+
+# Tài liệu ghi chú cục bộ
+Lab5_GiaiThichMaNguon.md

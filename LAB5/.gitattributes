@@ -1,0 +1,5 @@
+# File chạy trên Raspberry Pi / Linux phải giữ xuống dòng LF
+*.py text eol=lf
+*.sh text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
