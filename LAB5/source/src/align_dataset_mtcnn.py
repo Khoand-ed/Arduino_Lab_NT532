@@ -80,8 +80,10 @@ def main(args):
                 print(image_path)
                 if not os.path.exists(output_filename):
                     try:
-                        import imageio
-                        img = imageio.imread(image_path)
+                        import imageio  # còn dùng để ghi ảnh png bên dưới
+                        from PIL import Image, ImageOps
+                        with Image.open(image_path) as im:  # xoay theo EXIF như server (cv2.IMREAD_COLOR)
+                            img = np.asarray(ImageOps.exif_transpose(im).convert('RGB'))
                     except (IOError, ValueError, IndexError) as e:
                         errorMessage = '{}: {}'.format(image_path, e)
                         print(errorMessage)

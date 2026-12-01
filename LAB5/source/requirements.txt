@@ -1,12 +1,18 @@
-tensorflow
-keras
-scikit-learn
-opencv-python
+# Laptop / Edge server. Python 3.10 (TensorFlow 2.10 là bản cuối hỗ trợ Windows native
+# và là bản đã sinh ra Dataset/processed, Models/facemodel.pkl trong tài nguyên của đề).
+tensorflow==2.10.1
+keras==2.10.0
+protobuf==3.19.6
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.4.2
+opencv-python==4.10.0.84
 h5py
 matplotlib
 Pillow
 requests
 psutil
 imageio
+six
 flask
 flask_cors
