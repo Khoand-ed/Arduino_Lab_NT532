@@ -10,6 +10,8 @@ source/Models/*.pkl
 # Ảnh khuôn mặt (dữ liệu cá nhân) và kết quả đo
 source/Dataset/
 source/results/
+raspberry/Dataset/
+raspberry/results/
 
 # Môi trường Python và cache
 .venv/
